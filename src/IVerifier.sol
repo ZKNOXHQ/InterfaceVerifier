@@ -7,7 +7,7 @@ pragma solidity >=0.5.0;
  */
 interface ISigVerifier {
 
-    function setKey(bytes calldata key) external view returns (bytes memory);
+    function setKey(bytes calldata key) external returns (bytes memory);
 
     /**
      * @dev Verifies `signature` as a valid signature of `hash` by `key`.
